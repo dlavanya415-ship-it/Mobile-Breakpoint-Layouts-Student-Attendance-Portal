@@ -1,0 +1,6 @@
+{
+  "name": "Rollcall — Student Attendance Portal",
+  "description": "Mobile-first Student Attendance Portal indexing and filtering 55,000 attendance records with responsive CSS breakpoints and touch-gesture adaptations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
